@@ -38,7 +38,7 @@
 | 4 | [注入 APK 到 system](docs/04-注入APK到system.md) | CRBuilder 解包 → `system/app/` 平铺 → 重打包 |
 | 5 | [Magisk 修补 boot](docs/05-Magisk修补boot.md) | 架构必须选 **arm**，选错即砖 |
 | 6 | [解封 adb](docs/06-解封adb.md) | 三轮刷机才搞定，阿里的 `persist.sys.adb.enabled` 是关键 |
-| 7 | [安装 Magisk 拿到 root](docs/07-安装Magisk获取root.md) | 必须装成**普通应用**，塞 system 里 root 必坏 |
+| 7 | [安装 Magisk 拿到 root](docs/07-安装Magisk获取root.md) | 先删 system 里的 `magisk.apk`，再 `adb install` 装成**普通应用**；禁用 smartapp 强杀组件 |
 
 ### 优化与自救
 
